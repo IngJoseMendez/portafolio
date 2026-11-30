@@ -14,7 +14,7 @@ const LINES = [
   "const rol = 'full-stack · arquitectura'",
   "const diseño = [arquitectura, datos, IA]",
   "const construyo = [ERPs, apps de campo, IA]",
-  "const para = [distribuidoras, clínicas]",
+  "const para = [logística, salud, comercio, ...]",
 ]
 
 export default function Hero() {
