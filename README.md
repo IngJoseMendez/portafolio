@@ -1,7 +1,7 @@
 # Portafolio · José Méndez
 
 Arquitecto de soluciones de software e IA y desarrollador full stack (Java / Spring Boot, TypeScript, PostgreSQL).
-En vivo: https://portafolio-two-iota-97.vercel.app
+En vivo: https://ingjosemendez.dev
 
 ## Desarrollo
 

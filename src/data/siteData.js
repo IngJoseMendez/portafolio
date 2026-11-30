@@ -1,7 +1,7 @@
 export const siteData = {
   name: "José Méndez",
-  role: "Ingeniero de Sistemas · Desarrollador Full Stack",
-  specialty: "Java / Spring Boot · software de gestión con IA aplicada",
+  role: "Arquitecto de Soluciones de Software e IA",
+  specialty: "Ingeniero de Sistemas · Desarrollador Full Stack",
   experience: "Desde 2025 · sistemas en producción para empresas reales",
   degree: "Ingeniería de Sistemas · Universidad del Magdalena",
   languages: "Español nativo · Inglés B1",
@@ -17,12 +17,12 @@ export const siteData = {
     instagram: "https://www.instagram.com/jose.mendez1207/",
   },
   hero: {
-    kicker: "// ingeniero de sistemas · full stack java / spring boot · santa marta, co",
+    kicker: "// arquitecto de soluciones de software e ia · ingeniero de sistemas · santa marta, co",
     blurb: "Desarrollo software de gestión que empresas reales usan todos los días: cuatro empresas operan en mis sistemas y por ellos pasan más de 1.000 órdenes al mes.",
     chips: ["Java · Spring Boot", "SQL · PostgreSQL", "TypeScript", "React · Next.js", "Agentes de IA"],
   },
   bioLines: [
-    "Ingeniero de Sistemas de la Universidad del Magdalena y desarrollador full stack. Desde 2025 diseño, desarrollo y despliego sistemas empresariales end-to-end: levanto los procesos de negocio (ventas, facturación, inventario, cartera, operación en campo), los traduzco en requerimientos funcionales y no funcionales, y defino la arquitectura, el modelo de datos y las integraciones hasta dejar el sistema en producción.",
+    "Arquitecto de soluciones de software e IA, Ingeniero de Sistemas de la Universidad del Magdalena y desarrollador full stack. Desde 2025 diseño, desarrollo y despliego sistemas empresariales end-to-end: levanto los procesos de negocio (ventas, facturación, inventario, cartera, operación en campo), los traduzco en requerimientos funcionales y no funcionales, y defino la arquitectura, el modelo de datos y las integraciones hasta dejar el sistema en producción.",
     "He sido responsable técnico del ciclo de vida completo (análisis, diseño, desarrollo, despliegue y soporte) de plataformas como Surtix, un ERP para distribución mayorista con un agente de IA integrado a su API mediante tool calling, y STH Suite, una plataforma multi-tenant para tres empresas de servicios de agua, con app Android offline-first y exportación contable a Siigo. Documento las decisiones de arquitectura con sus alternativas y trade-offs, y diseño para la consistencia transaccional, la idempotencia y la trazabilidad de cada operación.",
     "Mi base técnica está en backend y datos (Java/Spring Boot, TypeScript/NestJS, PostgreSQL), integración de LLMs en procesos de negocio y prácticas de ingeniería como integración continua, pruebas automatizadas y respaldos con restauración verificada. Lo complemento con habilidades de consultoría: gestión de stakeholders no técnicos, priorización del alcance en entregas incrementales y comunicación clara de avances, riesgos y decisiones.",
   ],
