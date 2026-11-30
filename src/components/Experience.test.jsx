@@ -22,4 +22,12 @@ describe('Experience', () => {
     expect(enlaces).toHaveLength(siteData.timeline.filter(e => e.projectSlug).length)
     enlaces.forEach(a => expect(a.getAttribute('href')).toMatch(/^\/project\/\d+$/))
   })
+
+  it('cada proyecto freelance con slug enlaza a un proyecto que existe', () => {
+    render(<MemoryRouter><Experience /></MemoryRouter>)
+    const conSlug = siteData.timeline.flatMap(e => e.points).filter(p => typeof p === 'object' && p.slug)
+    const enlaces = screen.getAllByRole('link', { name: /^ver →$/ })
+    expect(enlaces).toHaveLength(conSlug.length)
+    enlaces.forEach(a => expect(a.getAttribute('href')).toMatch(/^\/project\/\d+$/))
+  })
 })
