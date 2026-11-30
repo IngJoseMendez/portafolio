@@ -33,12 +33,19 @@ export default function Experience() {
                   <p className="text-muted leading-relaxed mt-4">{e.summary}</p>
                   {e.points.length > 0 && (
                     <ul className="space-y-2 mt-4">
-                      {e.points.map(pt => (
-                        <li key={pt} className="flex items-start gap-2.5 text-sm text-ink">
-                          <span className="text-accent font-mono mt-0.5 shrink-0">▸</span>
-                          <span>{pt}</span>
-                        </li>
-                      ))}
+                      {e.points.map(pt => {
+                        const { text, slug } = typeof pt === 'string' ? { text: pt } : pt
+                        const id = slug ? idDe(slug) : undefined
+                        return (
+                          <li key={text} className="flex items-start gap-2.5 text-sm text-ink">
+                            <span className="text-accent font-mono mt-0.5 shrink-0">▸</span>
+                            <span>
+                              {text}
+                              {id && <> <Link to={`/project/${id}`} className="font-mono text-accent hover:underline whitespace-nowrap">ver →</Link></>}
+                            </span>
+                          </li>
+                        )
+                      })}
                     </ul>
                   )}
                   {(e.stack.length > 0 || projectId) && (
