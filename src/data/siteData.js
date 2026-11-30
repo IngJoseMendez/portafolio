@@ -56,10 +56,11 @@ export const siteData = {
       org: "Servitanques de la Costa (Servitanques · THS · H2O Vital)",
       dates: "jul. 2026 – presente",
       kind: "Práctica profesional",
-      summary: "Analicé, diseñé y desarrollé STH Suite, la plataforma con la que tres empresas dejaron el Excel y el WhatsApp para coordinar pedidos, despachos y cobros. Hoy la usan 15 personas y por ella pasan más de 400 órdenes al mes.",
+      summary: "Lideré el análisis, diseño, desarrollo e implementación de STH Suite, la plataforma con la que tres empresas dejaron el Excel y el WhatsApp para coordinar pedidos, despachos y cobros. Hoy la usan 15 personas y por ella pasan más de 400 órdenes al mes.",
       points: [
         "Levantamiento de procesos con cada área (operación, facturación, cartera, operarios y gerencia) y documentación del análisis y diseño de cada módulo antes de construirlo.",
         "Órdenes de servicio con máquina de estados, facturación para varias empresas con y sin IVA y exportación a Siigo, cartera, caja, nómina y panel del dueño.",
+        "Puesta en marcha con la gerencia y capacitación del personal de oficina, facturación y de los operarios en campo.",
         "App Android de los operarios con fotos, firmas y GPS, y mapa en vivo para despachar los carrotanques desde la oficina.",
       ],
       stack: ["TypeScript", "NestJS", "Prisma", "PostgreSQL", "Next.js", "Android"],
