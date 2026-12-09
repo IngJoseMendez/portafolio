@@ -1,4 +1,4 @@
-# Portafolio · José Méndez
+# Portafolio · Jose Méndez
 
 Arquitecto de soluciones de software e IA y desarrollador full stack (Java / Spring Boot, TypeScript, PostgreSQL).
 En vivo: https://ingjosemendez.dev

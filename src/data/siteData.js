@@ -1,5 +1,5 @@
 export const siteData = {
-  name: "José Méndez",
+  name: "Jose Méndez",
   role: "Arquitecto de Soluciones de Software e IA",
   specialty: "Ingeniero de Sistemas · Desarrollador Full Stack",
   experience: "Desde 2025 · sistemas en producción para empresas reales",
