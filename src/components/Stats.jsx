@@ -3,9 +3,9 @@ import { projectsData } from '../data/projectsData'
 
 const dosCifras = (n) => String(n).padStart(2, '0')
 // Impacto en producción, dato de Jose (nov-2026): STH Suite (3 empresas, 15 usuarios, 400+ órdenes/mes)
-// y Surtix (1 empresa, 5 usuarios, 300+ pedidos/mes)
+// Surtix (1 empresa, 5 usuarios, 300+ pedidos/mes) y Comercio Global Logístico (1 empresa)
 const STATS = [
-  { k: "04", v: "empresas operan en mis sistemas" },
+  { k: "05", v: "empresas operan en mis sistemas" },
   { k: "1.000+", v: "órdenes al mes en producción" },
   { k: "20", v: "usuarios a diario" },
   { k: dosCifras(projectsData.length), v: "proyectos" },
