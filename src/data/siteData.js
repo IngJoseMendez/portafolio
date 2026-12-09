@@ -18,7 +18,7 @@ export const siteData = {
   },
   hero: {
     kicker: "// arquitecto de soluciones de software e ia · ingeniero de sistemas · santa marta, co",
-    blurb: "Desarrollo software de gestión que empresas reales usan todos los días: cuatro empresas operan en mis sistemas y por ellos pasan más de 1.000 órdenes al mes.",
+    blurb: "Desarrollo software de gestión que empresas reales usan todos los días: cinco empresas operan en mis sistemas y por ellos pasan más de 1.000 órdenes al mes.",
     chips: ["Java · Spring Boot", "SQL · PostgreSQL", "TypeScript", "React · Next.js", "Agentes de IA"],
   },
   bioLines: [
