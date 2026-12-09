@@ -2,7 +2,7 @@ import Reveal from './ui/Reveal'
 import { projectsData } from '../data/projectsData'
 
 const dosCifras = (n) => String(n).padStart(2, '0')
-// Impacto en producción, dato de José (nov-2026): STH Suite (3 empresas, 15 usuarios, 400+ órdenes/mes)
+// Impacto en producción, dato de Jose (nov-2026): STH Suite (3 empresas, 15 usuarios, 400+ órdenes/mes)
 // y Surtix (1 empresa, 5 usuarios, 300+ pedidos/mes)
 const STATS = [
   { k: "04", v: "empresas operan en mis sistemas" },
